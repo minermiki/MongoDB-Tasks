@@ -7,7 +7,7 @@ let db;
 async function connectDB() {
     try {
         await client.connect();
-        db = await client.db('notes');
+        db = await client.db('tasks');
         console.log('Połączono z MongoDB');
     } catch (err) {
         console.error('Błąd połączenia z MongoDB:', err);

@@ -1,11 +1,11 @@
 <%- include('../partials/header') %>
 <main>
     <ul>
-        <% notes.forEach(note => { %>
+        <% tasks.forEach(task => { %>
             <li>
-                <b><%= note.title %></b> - <%= note.content %>
-                <a href="/edit/<%= note._id %>">Edytuj</a>
-                <form action="/delete/<%= note._id %>" method="POST" style="display:inline;">
+                <b><%= task.title %></b> - <%= task.description %> [<%= task.status %>]
+                <a href="/edit/<%= task._id %>">Edytuj</a>
+                <form action="/delete/<%= task._id %>" method="POST" style="display:inline;">
                     <button type="submit">Usuń</button>
                 </form>
             </li>

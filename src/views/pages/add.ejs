@@ -1,9 +1,14 @@
 <%- include('../partials/header') %>
 <main>
-    <h2>Dodaj notatkę</h2>
+    <h2>Dodaj zadanie</h2>
     <form action="/add" method="POST">
         <input type="text" name="title" placeholder="Tytuł" required><br>
-        <textarea name="content" placeholder="Treść"></textarea><br>
+        <textarea name="description" placeholder="Opis"></textarea><br>
+        <select name="status">
+            <option value="do zrobienia">do zrobienia</option>
+            <option value="w toku">w toku</option>
+            <option value="zakończone">zakończone</option>
+        </select><br>
         <button type="submit">Zapisz</button>
     </form>
 </main>
